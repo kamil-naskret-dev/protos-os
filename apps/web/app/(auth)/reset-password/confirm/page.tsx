@@ -4,7 +4,7 @@ import { AuthSplitLayout } from "../../../../domains/auth/components/auth-split-
 import { UpdatePasswordForm } from "../../../../domains/auth/components/update-password-form";
 
 export const metadata: Metadata = {
-  title: "Nowe hasło — protos-os",
+  title: "Nowe hasło",
 };
 
 export default function ResetPasswordConfirmPage() {
