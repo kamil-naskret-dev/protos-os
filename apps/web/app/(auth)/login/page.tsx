@@ -4,7 +4,7 @@ import { AuthSplitLayout } from "../../../domains/auth/components/auth-split-lay
 import { LoginForm } from "../../../domains/auth/components/login-form";
 
 export const metadata: Metadata = {
-  title: "Logowanie — protos-os",
+  title: "Logowanie",
 };
 
 export default function LoginPage() {

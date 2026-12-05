@@ -4,7 +4,7 @@ import { AuthSplitLayout } from "../../../domains/auth/components/auth-split-lay
 import { RegisterForm } from "../../../domains/auth/components/register-form";
 
 export const metadata: Metadata = {
-  title: "Rejestracja — protos-os",
+  title: "Rejestracja",
 };
 
 export default function RegisterPage() {

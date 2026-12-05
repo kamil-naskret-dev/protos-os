@@ -4,7 +4,7 @@ import { AuthSplitLayout } from "../../../domains/auth/components/auth-split-lay
 import { ResetPasswordForm } from "../../../domains/auth/components/reset-password-form";
 
 export const metadata: Metadata = {
-  title: "Resetowanie hasła — protos-os",
+  title: "Resetowanie hasła",
 };
 
 export default function ResetPasswordPage() {
