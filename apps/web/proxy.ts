@@ -6,7 +6,7 @@ const AUTH_ROUTES = ["/login", "/register", "/reset-password"];
 const PROTECTED_PREFIXES = ["/dashboard"];
 
 function isAuthRoute(pathname: string) {
-  return AUTH_ROUTES.some((route) => pathname === route || pathname.startsWith(route + "/"));
+  return AUTH_ROUTES.some((route) => pathname === route);
 }
 
 function isProtectedRoute(pathname: string) {

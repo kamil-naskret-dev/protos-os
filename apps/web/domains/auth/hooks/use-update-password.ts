@@ -19,6 +19,7 @@ export function useUpdatePassword() {
       return false;
     }
 
+    await supabase.auth.signOut();
     setSuccess(true);
     return true;
   }

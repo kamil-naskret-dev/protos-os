@@ -152,16 +152,15 @@ export function Sidebar({ userEmail, userName }: SidebarProps) {
               <p className="truncate text-[10px] text-muted-foreground">{userEmail}</p>
             </div>
           )}
-          {!collapsed && (
-            <button
-              type="button"
-              onClick={signOut}
-              aria-label="Wyloguj się"
-              className="shrink-0 rounded p-0.5 text-muted-foreground transition-colors hover:text-destructive"
-            >
-              <LogOut className="size-3.5" aria-hidden="true" />
-            </button>
-          )}
+          <button
+            type="button"
+            onClick={signOut}
+            title="Wyloguj się"
+            aria-label="Wyloguj się"
+            className="shrink-0 rounded p-0.5 text-muted-foreground transition-colors hover:text-destructive"
+          >
+            <LogOut className="size-3.5" aria-hidden="true" />
+          </button>
         </div>
       </div>
     </aside>

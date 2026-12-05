@@ -9,11 +9,15 @@ export function useResetPassword() {
   const [serverError, setServerError] = useState<string | null>(null);
   const [emailSent, setEmailSent] = useState(false);
 
-  async function resetPassword(values: ResetPasswordFormValues): Promise<boolean> {
+  async function resetPassword(
+    values: ResetPasswordFormValues,
+    captchaToken?: string,
+  ): Promise<boolean> {
     setServerError(null);
     const supabase = createClient();
     const { error } = await supabase.auth.resetPasswordForEmail(values.email, {
-      redirectTo: `${window.location.origin}/reset-password/confirm`,
+      redirectTo: `${window.location.origin}/auth/callback?next=/reset-password/confirm`,
+      ...(captchaToken && { captchaToken }),
     });
 
     if (error) {

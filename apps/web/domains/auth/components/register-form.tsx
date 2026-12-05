@@ -118,7 +118,7 @@ export function RegisterForm() {
             id="password"
             type={showPassword ? "text" : "password"}
             autoComplete="new-password"
-            placeholder="min. 8 znaków"
+            placeholder="min. 12 znaków"
             disabled={isSubmitting}
             aria-required="true"
             aria-invalid={!!errors.password}
