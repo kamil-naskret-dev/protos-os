@@ -23,6 +23,7 @@ export function useSignUp() {
       return false;
     }
 
+    await supabase.auth.signOut();
     setEmailSent(true);
     return true;
   }
