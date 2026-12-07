@@ -12,7 +12,7 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@hookform/resolvers": "^5.9.1",
+    "@hookform/resolvers": "^7.0.10",
     "@marsidev/react-turnstile": "^1.6.2",
     "@protos/types": "workspace:*",
     "@protos/ui": "workspace:*",
